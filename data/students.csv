@@ -1,0 +1,21 @@
+StudentID,Name,Math,Science,English,History,Computer,Attendance
+S001,Aarav Sharma,85,78,72,88,92,91
+S002,Priya Patel,92,88,95,76,89,96
+S003,Rohit Verma,55,60,58,62,70,75
+S004,Sneha Gupta,78,82,88,74,85,88
+S005,Amit Kumar,45,50,48,55,60,65
+S006,Pooja Singh,88,91,85,90,94,98
+S007,Rahul Joshi,62,58,65,70,68,80
+S008,Anjali Mehta,95,92,98,88,96,99
+S009,Vikram Yadav,40,45,42,50,55,60
+S010,Kavita Nair,75,80,78,82,79,85
+S011,Suresh Reddy,68,72,65,75,80,82
+S012,Meena Iyer,82,85,90,80,88,94
+S013,Arjun Bose,58,55,60,65,62,72
+S014,Deepika Raj,90,87,92,85,93,97
+S015,Nikhil Tiwari,48,52,45,58,65,68
+S016,Riya Chopra,77,79,82,76,84,89
+S017,Sanjay Mishra,65,68,70,72,75,78
+S018,Lakshmi Das,85,88,86,84,90,93
+S019,Kartik Shah,52,48,55,60,58,70
+S020,Ananya Pillai,93,96,91,94,97,100

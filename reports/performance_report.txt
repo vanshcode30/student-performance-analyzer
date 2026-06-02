@@ -1,0 +1,50 @@
+=================================================================
+         STUDENT PERFORMANCE ANALYSIS REPORT
+=================================================================
+
+CLASS SUMMARY
+----------------------------------------
+  Total Students   : 20
+  Passed           : 20
+  Failed           : 0
+  Class Average    : 74.16%
+  Highest Score    : 94.20%
+  Lowest Score     : 46.40%
+
+SUBJECT-WISE STATISTICS
+----------------------------------------
+  Subject        Mean   Median    Std   Max   Min
+  ---------------------------------------------
+  Math          71.65     76.0  17.08    95    40
+  Science        72.7     78.5   16.3    96    45
+  English       73.25     75.0  17.25    98    42
+  History        74.2     75.5  12.27    94    50
+  Computer       79.0     82.0  13.51    97    55
+
+GRADE DISTRIBUTION
+----------------------------------------
+    A  ███████  (7 students)
+   A+  ██  (2 students)
+    B  ████  (4 students)
+    C  ███  (3 students)
+    D  ███  (3 students)
+    F  █  (1 students)
+
+TOP 5 PERFORMERS
+----------------------------------------
+  Ananya Pillai        94.20%  Grade: A+
+  Anjali Mehta         93.80%  Grade: A+
+  Pooja Singh          89.60%  Grade: A
+  Deepika Raj          89.40%  Grade: A
+  Priya Patel          88.00%  Grade: A
+
+STUDENTS NEEDING ATTENTION (< 60%)
+----------------------------------------
+  Vikram Yadav         46.40%  Status: Pass
+  Amit Kumar           51.60%  Status: Pass
+  Nikhil Tiwari        53.60%  Status: Pass
+  Kartik Shah          54.60%  Status: Pass
+
+=================================================================
+                    END OF REPORT
+=================================================================
